@@ -1,0 +1,12 @@
+# Virtual Environments
+venv/
+.venv/
+
+# Serialized Model Weights
+*.pkl
+*.keras
+model_config.pkl
+
+# System files
+.DS_Store
+__pycache__/
